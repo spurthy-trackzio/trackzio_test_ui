@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "data-analyst-founders-office-intern",
+    "title": "Data Analyst & Founder's Office Intern",
+    "description": "Help us understand user behavior, optimize AI models, and drive product decisions with data.",
+    "location": "Remote · India",
+    "type": "Internship",
+    "applyUrl": "https://forms.gle/2A5H7bdf7PEohwS78",
+    "order": 1,
+    "published": true
+  },
+  {
+    "slug": "product-intern",
+    "title": "Product Intern",
+    "description": "Work across research, design, and engineering to create exceptional mobile experiences.",
+    "location": "Bangalore, India",
+    "type": "Internship",
+    "applyUrl": "https://forms.gle/rUUzTSfuLh64dPbt6",
+    "order": 2,
+    "published": true
+  }
+]

@@ -1,0 +1,195 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* SaaS Clean Teal/Green Theme */
+    --background: 180 10% 97%;
+    --foreground: 180 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 180 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 180 25% 15%;
+
+    --primary: 168 55% 28%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 168 30% 90%;
+    --secondary-foreground: 168 55% 28%;
+
+    --muted: 180 10% 94%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 168 25% 93%;
+    --accent-foreground: 168 55% 28%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 180 10% 90%;
+    --input: 180 10% 90%;
+    --ring: 168 55% 28%;
+
+    --radius: 1rem;
+
+    --body-foreground: 0 0% 35%;
+
+    /* Section backgrounds */
+    --section-tinted: 168 20% 95%;
+
+    /* Footer */
+    --footer-bg: 168 55% 22%;
+
+    --sidebar-background: 180 10% 97%;
+    --sidebar-foreground: 0 0% 35%;
+    --sidebar-primary: 168 55% 28%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 168 25% 93%;
+    --sidebar-accent-foreground: 168 55% 28%;
+    --sidebar-border: 180 10% 90%;
+    --sidebar-ring: 168 55% 28%;
+
+    /* Custom tokens */
+    --gradient-primary: linear-gradient(135deg, hsl(168 55% 28%), hsl(168 40% 38%));
+    --gradient-hero: linear-gradient(180deg, hsl(180 10% 97%) 0%, hsl(180 10% 95%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(168 10% 98%));
+    --shadow-glow: 0 8px 30px -8px hsl(168 55% 28% / 0.18);
+    --shadow-card: 0 4px 24px -4px rgba(0, 50, 40, 0.08);
+    --font-display: var(--font-display-family), system-ui, sans-serif;
+    --font-body: var(--font-body-family), system-ui, sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background;
+    color: hsl(var(--body-foreground));
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    color: hsl(var(--foreground));
+  }
+}
+
+@layer components {
+  .type-kicker {
+    @apply mb-3 text-sm font-medium uppercase tracking-[0.2em] text-primary;
+  }
+
+  .type-title {
+    @apply text-balance text-3xl font-bold leading-tight sm:text-4xl;
+    font-family: var(--font-display);
+  }
+
+  .type-page-title {
+    @apply text-balance text-4xl font-bold leading-tight sm:text-5xl;
+    font-family: var(--font-display);
+  }
+
+  .type-lead {
+    @apply text-base leading-relaxed text-muted-foreground sm:text-lg;
+  }
+
+  .type-body {
+    @apply text-base leading-relaxed text-muted-foreground;
+  }
+
+  .type-copy {
+    @apply text-base leading-relaxed text-foreground;
+  }
+
+  .type-card-title {
+    @apply text-lg font-bold leading-snug text-foreground;
+    font-family: var(--font-display);
+  }
+
+  .type-stat {
+    @apply text-4xl font-bold leading-none sm:text-5xl lg:text-6xl;
+    font-family: var(--font-display);
+  }
+
+  .type-disclaimer-title {
+    @apply mb-4 text-xl font-bold leading-tight sm:text-2xl;
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-primary);
+  }
+
+  .card-glass {
+    background: hsl(var(--card));
+    box-shadow: var(--shadow-card);
+    @apply rounded-2xl;
+  }
+
+  .card-hover {
+    cursor: pointer;
+    box-shadow: var(--shadow-card);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .card-hover:hover {
+    box-shadow: 0 16px 40px -12px rgba(6, 78, 59, 0.28);
+  }
+
+  .card-hover:not(.card-hover-motion):hover {
+    transform: translateY(-0.375rem);
+  }
+
+  .card-hover-icon {
+    transition: transform 0.3s ease;
+  }
+
+  .card-hover:hover .card-hover-icon {
+    transform: scale(1.1);
+  }
+
+  .card-hover-title {
+    transition: color 0.3s ease;
+  }
+
+  .card-hover:hover .card-hover-title {
+    color: hsl(var(--primary));
+  }
+
+  .glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24;
+  }
+
+  .snap-y {
+    scroll-snap-type: y proximity;
+  }
+
+  .snap-start {
+    scroll-snap-align: start;
+  }
+
+  .container-site {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .bg-section-tinted {
+    background-color: hsl(var(--section-tinted));
+  }
+}

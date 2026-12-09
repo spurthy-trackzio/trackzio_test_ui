@@ -1,0 +1,83 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.coinzy.trackzio",
+      "sha256_cert_fingerprints": [
+        "D3:9C:3C:76:CF:A1:8F:65:EE:AB:D6:32:13:10:79:FD:69:DD:17:AD:03:BD:C5:43:AB:D6:65:6E:05:4B:4A:57"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.trackzio.banknote",
+      "sha256_cert_fingerprints": [
+        "35:D7:71:1C:E7:56:D7:D4:F7:30:67:35:37:62:85:77:2D:D6:D7:78:0A:E4:0E:D0:71:09:34:4A:67:60:B6:25"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.trackzio.minerals",
+      "sha256_cert_fingerprints": [
+        "65:FF:26:D1:72:AB:B3:86:B1:A5:58:5B:5B:7C:D6:63:D8:20:B4:3F:D7:33:B4:6E:68:3D:BD:A9:E9:A4:51:5A",
+        "85:6D:9D:DC:3C:E0:83:0B:CE:16:04:7D:46:4D:C1:99:D1:20:E5:B2:C6:6B:ED:8A:57:B7:0D:0D:76:37:83:71"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.trackzio.minerals.dev",
+      "sha256_cert_fingerprints": [
+        "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C",
+        "65:FF:26:D1:72:AB:B3:86:B1:A5:58:5B:5B:7C:D6:63:D8:20:B4:3F:D7:33:B4:6E:68:3D:BD:A9:E9:A4:51:5A"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.trackzio.plants",
+      "sha256_cert_fingerprints": [
+        "A7:78:1C:3F:AF:62:5C:7D:E8:D5:12:15:6A:5F:F8:8A:13:C1:CF:4F:4B:9A:08:CF:88:1D:CA:FC:3B:0C:6B:EB",
+        "7F:07:5B:22:F0:50:44:C4:C4:69:13:A3:58:82:54:5E:65:7E:D7:46:3F:9F:86:C4:CC:3F:B9:0B:70:B4:AB:BD"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.trackzio.plants.dev",
+      "sha256_cert_fingerprints": [
+        "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C",
+        "A7:78:1C:3F:AF:62:5C:7D:E8:D5:12:15:6A:5F:F8:8A:13:C1:CF:4F:4B:9A:08:CF:88:1D:CA:FC:3B:0C:6B:EB"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.insect.trackzio",
+      "sha256_cert_fingerprints": [
+        "38:E1:BF:FD:6C:F1:EF:C6:93:A1:76:2C:70:AE:EA:94:4D:B2:95:AA:67:2F:AC:13:8F:BB:7F:23:20:52:91:A9",
+        "CB:C9:3C:53:A0:6F:0D:0F:05:1A:6C:FF:0B:B2:E6:2E:F3:D5:4B:7C:91:8E:43:46:01:62:5B:34:87:06:E2:C6"
+      ]
+    }
+  }
+]

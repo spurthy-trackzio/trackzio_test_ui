@@ -1,0 +1,357 @@
+[
+  {
+    "id": "coinzy",
+    "slug": "coinzy",
+    "published": true,
+    "order": 1,
+    "name": "Coinzy",
+    "fullName": "Coinzy - Coin AI Identification",
+    "tagline": "Identify, value, and explore coins",
+    "longDescription": "Coinzy is our wedge into the world of coins, where we're going deeper to understand collectors, refine our model, and build the playbook for adjacent hobbies. Today, the platform brings these experiences together: identify coins from around the world with AI, explore and search a global coin catalog, discover their history, rarity, and value. Build your collection, connect with fellow collectors, buy and sell coins, and ask an experienced numismatist for a second opinion right in the app.",
+    "accentHsl": "174 60% 35%",
+    "logo": "coinzy-logo.png",
+    "iosUrl": "https://apps.apple.com/app/id6752857760",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.coinzy.trackzio",
+    "seoTitle": "Coinzy AI: Coin Identifier, Collection and Marketplace",
+    "seoDescription": "Scan a coin to learn its history, rarity, and estimated value. Keep your collection in one place, and buy and sell with other collectors and connect with real experts for appraisals. Free on iPhone and Android.",
+    "ogImage": "/og/coinzy.webp",
+    "heroTitle": "Everything for your coins, in one app.",
+    "heroDescription": "Identify any coin and learn its history and value, get an expert's opinion, keep your collection organized, and buy and sell with collectors and dealers on the Coinzy marketplace.",
+    "stats": {
+      "downloads": "250K+",
+      "rating": "380K+",
+      "dau": "1,000+"
+    },
+    "features": [
+      "AI Identifier",
+      "Know Your Coin",
+      "Connect with Experts",
+      "Discover Value",
+      "Global Catalogue",
+      "Private Collections",
+      "Marketplace",
+      "Community"
+    ],
+    "featureCaptions": [
+      "Take a photo and get the coin's name, country, year, and denomination.",
+      "Read the history behind each coin and the era it comes from.",
+      "Ask an experienced numismatist to review your coin and get a report within 72 hours.",
+      "See estimated value ranges by condition, from worn to uncirculated.",
+      "Browse more than 380,000 coins from around the world.",
+      "Track what you own, what you've identified and what you want.",
+      "List coins for free and contact sellers directly by phone or email.",
+      "Share finds and see what other collectors are posting."
+    ],
+    "screenshots": [
+      "coinzy-1.webp",
+      "coinzy-2.webp",
+      "coinzy-3.webp",
+      "coinzy-4.webp",
+      "coinzy-5.webp",
+      "coinzy-6.webp",
+      "coinzy-7.webp",
+      "coinzy-8.webp"
+    ]
+  },
+  {
+    "id": "banknotes",
+    "slug": "banknotes",
+    "published": true,
+    "order": 2,
+    "name": "Banknote",
+    "fullName": "Banknote Identification AI",
+    "tagline": "Identify, value, and explore banknotes",
+    "longDescription": "Banknote is our wedge into the world of banknotes, where we're going deeper to understand collectors, refine our model, and build the playbook for adjacent hobbies. Today, the platform brings these experiences together: identify banknotes from around the world with AI, explore and search a global banknote catalog, discover their history, rarity, value, and security features. Build your collection, connect with fellow collectors, and buy and sell banknotes in the app.",
+    "accentHsl": "152 55% 32%",
+    "logo": "banknotes-logo.png",
+    "iosUrl": "https://apps.apple.com/us/app/banknote-identification-ai/id6747063766",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.trackzio.banknote&pcampaignid=web_share",
+    "stats": {
+      "downloads": "40K+",
+      "rating": "4.3+",
+      "dau": "7K+"
+    },
+    "features": [
+      "AI Identifier",
+      "Know Your Banknote",
+      "Discover Value",
+      "Global Catalogue",
+      "Private Collections",
+      "Marketplace",
+      "Community"
+    ],
+    "screenshots": [
+      "banknotes-1.png",
+      "banknotes-2.png",
+      "banknotes-3.png",
+      "banknotes-4.png",
+      "banknotes-5.png",
+      "banknotes-6.png",
+      "banknotes-7.png"
+    ]
+  },
+  {
+    "id": "insecto",
+    "slug": "insecto",
+    "published": true,
+    "order": 3,
+    "name": "Insecto",
+    "fullName": "Insecto AI: Bug Identifier",
+    "tagline": "Discover insects and learn about them instantly",
+    "longDescription": "Point your camera at any insect and Insecto will identify it instantly. Get detailed information about species, habitat, behavior, and whether they are beneficial or harmful.",
+    "accentHsl": "78 45% 42%",
+    "logo": "insecto-logo.png",
+    "iosUrl": null,
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.insect.trackzio&pcampaignid=web_share",
+    "stats": {
+      "downloads": "Coming soon",
+      "rating": "4.5+",
+      "dau": "Coming soon"
+    },
+    "features": [
+      "AI Identifier",
+      "Global Catalogue",
+      "Get bite advices",
+      "Community",
+      "Private Collection",
+      "AI Expert",
+      "Which Insect are you?",
+      "Dark mode"
+    ],
+    "screenshots": [
+      "insecto-1.png",
+      "insecto-2.png",
+      "insecto-3.png",
+      "insecto-4.png",
+      "insecto-5.png",
+      "insecto-6.png",
+      "insecto-7.png",
+      "insecto-8.png"
+    ]
+  },
+  {
+    "id": "habiteazy",
+    "slug": "habiteazy",
+    "published": true,
+    "order": 4,
+    "name": "Habiteazy",
+    "fullName": "Habit Eazy - Habit & To Do Pal",
+    "tagline": "Build positive habits and stay consistent",
+    "longDescription": "Habiteazy makes habit building simple and rewarding. Track your streaks, set reminders, and visualize your progress with beautiful charts and motivational insights.",
+    "accentHsl": "270 55% 50%",
+    "logo": "habiteazy-logo.png",
+    "iosUrl": "https://apps.apple.com/in/app/habit-eazy-habit-to-do-pal/id6738790392",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.progresspal&pcampaignid=web_share",
+    "stats": {
+      "downloads": "250K+",
+      "rating": "4.4+",
+      "dau": "30K+"
+    },
+    "features": [
+      "Productivity Boost",
+      "Track Tasks",
+      "Custom Habits",
+      "Stats & Insights",
+      "Dark mode",
+      "Timer",
+      "Widgets",
+      "Watches"
+    ],
+    "screenshots": [
+      "habiteazy-1.png",
+      "habiteazy-2.png",
+      "habiteazy-3.png",
+      "habiteazy-4.png",
+      "habiteazy-5.png",
+      "habiteazy-6.png",
+      "habiteazy-7.png",
+      "habiteazy-8.png"
+    ]
+  },
+  {
+    "id": "rockzy",
+    "slug": "rockzy",
+    "published": true,
+    "order": 5,
+    "name": "Rockzy",
+    "fullName": "Rockzy: AI Rock Identifier",
+    "tagline": "AI Rock & Mineral Identifier",
+    "longDescription": "Scan, collect, and explore over 8,000+ rocks and minerals with powerful AI tools. Identify rocks instantly, chat with AI, and build your collection.",
+    "accentHsl": "30 70% 45%",
+    "logo": "rockzy-logo-new.png",
+    "iosUrl": "https://apps.apple.com/us/app/rockzy-ai-rock-identifier/id6758651735",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.trackzio.minerals&pcampaignid=web_share",
+    "stats": {
+      "downloads": "Coming soon",
+      "rating": "4.5+",
+      "dau": "Coming soon"
+    },
+    "features": [
+      "AI Identifier",
+      "Global Catalogue",
+      "Zodiac Stones",
+      "Private Collections",
+      "Discover Value",
+      "Know Your Coin",
+      "Community",
+      "Which Rock Are You?"
+    ],
+    "screenshots": [
+      "rockzy-1.png",
+      "rockzy-2.png",
+      "rockzy-3.png",
+      "rockzy-4.png",
+      "rockzy-5.png",
+      "rockzy-6.png",
+      "rockzy-7.png",
+      "rockzy-8.png"
+    ]
+  },
+  {
+    "id": "plantzy",
+    "slug": "plantzy",
+    "published": true,
+    "order": 6,
+    "name": "Plantzy",
+    "fullName": "Plantzy AI: Plant Care and ID",
+    "tagline": "Scan, track, identify and care for all plants",
+    "longDescription": "Plantzy uses advanced image recognition to identify plants and gives detailed suggestions on their care and growth. With a litany of smart tools integrated in the app, plant care has never been easier.",
+    "accentHsl": "174 45% 28%",
+    "logo": "plantzy-logo.png",
+    "iosUrl": "https://apps.apple.com/us/app/plantzy-ai-plant-id-and-care/id6770974717",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.trackzio.plants&pcampaignid=web_share",
+    "stats": {
+      "downloads": "Coming soon",
+      "rating": "Coming soon",
+      "dau": "Coming soon"
+    },
+    "features": [
+      "AI plant identification",
+      "Global Catalogue",
+      "Diagnose your Plants",
+      "Care Schedules",
+      "Smart AI Tools",
+      "AI Expert",
+      "Plant Care Guides",
+      "Join the Community"
+    ],
+    "screenshots": [
+        "plantzy-7.png",
+      "plantzy-8.png",
+        "plantzy-6.png",
+      "plantzy-1.png",
+      "plantzy-4.png",
+      "plantzy-2.png",
+      "plantzy-3.png",
+      "plantzy-5.png"
+    ]
+  },
+  {
+    "id": "antiqzy",
+    "slug": "antiqzy",
+    "published": true,
+    "order": 7,
+    "name": "Antiqzy",
+    "fullName": "Antiqzy AI: Antique Identifier",
+    "tagline": "Identify antiques, vintage items, and collectibles with AI",
+    "longDescription": "Antiqzy helps you identify antiques, vintage items, and collectibles from photos. Get AI-generated insights like type, era, style, material, origin, condition indicators, and an estimated value range. Save items to collections, chat with AI, and optionally share or list items in the community/marketplace.",
+    "accentHsl": "32 60% 40%",
+    "logo": "antiqzy-logo.png",
+    "iosUrl": null,
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.trackzio.antiquevintage&pcampaignid=web_share",
+    "stats": {
+      "downloads": "Coming soon",
+      "rating": "Coming soon",
+      "dau": "Coming soon"
+    },
+    "features": [
+      "ai identification",
+      "collect and track",
+      "discover value of your collection",
+      "history rairty etc of your antiques",
+      "global catalogue with database of more than 100K antiques",
+      "ask ai",
+      "feed",
+      "which antique are you ! - fun element"
+    ],
+    "screenshots": [
+      "antiqzy-1.png",
+      "antiqzy-2.png",
+      "antiqzy-3.png",
+      "antiqzy-4.png",
+      "antiqzy-5.png",
+      "antiqzy-6.png",
+      "antiqzy-7.png",
+      "antiqzy-8.png"
+    ]
+  },
+  {
+    "id": "shroomzy",
+    "slug": "shroomzy",
+    "published": true,
+    "order": 8,
+    "name": "Shroomzy",
+    "fullName": "Shroomzy: Mushroom Identifier",
+    "tagline": "Identify mushrooms by photo with AI, maps, toxicity details and a fungi guide.",
+    "longDescription": "Shroomzy: Mushroom Identifier is an AI-powered mushroom identification app for nature lovers, mushroom hunters, foragers, students and anyone who wants to learn about fungi. Take a photo or upload one from your gallery to identify mushrooms and explore likely matches in seconds. Explore a fungi guide with edibility and toxicity details, use the mushroom map for seasonal discovery, save finds to your collection, ask AI about fungi, and share discoveries with the community.",
+    "accentHsl": "95 35% 32%",
+    "logo": "shroomzy-logo.png",
+    "iosUrl": null,
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.trackzio.mushrooms&pcampaignid=web_share",
+    "stats": {
+      "downloads": "Coming soon",
+      "rating": "Coming soon",
+      "dau": "Coming soon"
+    },
+    "features": [
+      "Mushroom AI Identification",
+      "Mushroom Details",
+      "Discover 9000 + species (Global Catalogue)",
+      "Build your own collection",
+      "Safety Guide : Safe, edible or poisonous",
+      "Ask AI",
+      "Which mushroom are u?",
+      "Feed"
+    ],
+    "screenshots": [
+      "shroomzy-1.png",
+      "shroomzy-2.png",
+      "shroomzy-3.png",
+      "shroomzy-4.png",
+      "shroomzy-5.png",
+      "shroomzy-6.png",
+      "shroomzy-7.png",
+      "shroomzy-8.png"
+    ]
+  },
+  {
+    "id": "birdzy",
+    "slug": "birdzy",
+    "published": true,
+    "order": 9,
+    "name": "Birdzy",
+    "fullName": "Birdzy: Bird Identifier",
+    "tagline": "Identify birds from a photo",
+    "longDescription": "Birdzy: Bird Identifier is an AI-powered bird identification app for birdwatchers, nature lovers, students, and anyone who wants to learn the birds around them. Take a photo, upload one from your gallery, or record a call to identify birds and explore likely matches in seconds. If the photo or sound is not clear enough, answer a few questions about size, color, habitat, place, and date to narrow the species. Open a field guide for each match, save sightings to your collection, keep recordings in the Bird Sound Library, explore birds and hotspots near you on the map, meet Bird of the Day, ask AI about birds, and share finds with the community.",
+    "accentHsl": "200 45% 40%",
+    "logo": "birdzy-logo.png",
+    "iosUrl": null,
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.trackzio.birds",
+    "stats": {
+      "downloads": "Coming soon",
+      "rating": "Coming soon",
+      "dau": "Coming soon"
+    },
+    "features": [
+      "AI Identifier",
+      "Species guide"
+    ],
+    "featureCaptions": [
+      "Take a photo and get the species name.",
+      "Read habitat and range for each match."
+    ],
+    "screenshots": [
+      "birdzy-1.png"
+    ]
+  }
+]
